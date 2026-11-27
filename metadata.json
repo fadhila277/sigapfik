@@ -1,0 +1,8 @@
+{
+  "name": "Remix SIGAP FIK",
+  "description": "Sistem Integrasi Gerbang Administrasi \u0026 Peminjaman — FIK UPN Veteran Jakarta",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
